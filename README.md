@@ -22,8 +22,8 @@ All are plain Win32 programs in C that use only DLLs that ship with Windows.
 ## Install
 
 1. Download [`DevToolsUpdater.exe`](https://github.com/SayedHasan1985/developer-tools-updater/raw/main/release/DevToolsUpdater.exe).
-2. Run it, tick the tools you want and choose **Install**. Windows asks for administrator approval.
-3. Choose the two Windows accounts, and sign in to both.
+2. Run it, choose the two Windows accounts, tick the tools you want and choose **Install**. Windows asks for administrator approval.
+3. Sign in to both accounts and leave both signed in.
 
 The updater offers only the tools in its current [release list](https://github.com/SayedHasan1985/developer-tools-updater/blob/main/release/manifest.txt). Each repository also has a ready-built .exe or build steps. The files aren't code-signed, so SmartScreen may warn the first time.
 
