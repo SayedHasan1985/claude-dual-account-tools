@@ -14,3 +14,7 @@
 	path = dual-account-power-profile
 	url = https://github.com/SayedHasan1985/dual-account-power-profile.git
 	branch = main
+[submodule "windows-messages-pipe"]
+	path = windows-messages-pipe
+	url = https://github.com/SayedHasan1985/windows-messages-pipe.git
+	branch = main
