@@ -12,9 +12,9 @@ Each tool has its own repository and is included here as a Git submodule.
 
 | Tool | What it does |
 |---|---|
-| [Account Switcher](https://github.com/SayedHasan1985/windows-account-switcher) | Switches between two signed-in Windows accounts with one click, and brings your clipboard along |
-| [Notification Pipe](https://github.com/SayedHasan1985/notification-pipe) | Shows one account's notifications in the other; click one to switch |
-| [Power Profile Tray](https://github.com/SayedHasan1985/power-profile-tray) | Switches between normal sleep settings and staying awake |
+| [Account Switcher](https://github.com/SayedHasan1985/dual-account-switcher) | Switches between two signed-in Windows accounts with one click, and brings your clipboard along |
+| [Notification Pipe](https://github.com/SayedHasan1985/dual-account-notification-pipe) | Shows one account's notifications in the other; click one to switch |
+| [Power Profile Tray](https://github.com/SayedHasan1985/dual-account-power-profile) | Switches between normal sleep settings and staying awake |
 | [Developer Tools Updater](https://github.com/SayedHasan1985/developer-tools-updater) | Installs the tools you tick, starts them with Windows and keeps them up to date |
 
 All are plain Win32 programs in C that use only DLLs that ship with Windows.
@@ -23,7 +23,7 @@ All are plain Win32 programs in C that use only DLLs that ship with Windows.
 
 1. Download [`DevToolsUpdater.exe`](https://github.com/SayedHasan1985/developer-tools-updater/raw/main/release/DevToolsUpdater.exe).
 2. Run it, tick the tools you want and choose **Install**. Windows asks for administrator approval.
-3. Sign in to both Windows accounts, then choose the two accounts in Account Switcher.
+3. Choose the two Windows accounts, and sign in to both.
 
 The updater offers only the tools in its current [release list](https://github.com/SayedHasan1985/developer-tools-updater/blob/main/release/manifest.txt). Each repository also has a ready-built .exe or build steps. The files aren't code-signed, so SmartScreen may warn the first time.
 

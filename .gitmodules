@@ -1,16 +1,16 @@
-[submodule "windows-account-switcher"]
-	path = windows-account-switcher
-	url = https://github.com/SayedHasan1985/windows-account-switcher.git
-	branch = main
-[submodule "notification-pipe"]
-	path = notification-pipe
-	url = https://github.com/SayedHasan1985/notification-pipe.git
-	branch = main
-[submodule "power-profile-tray"]
-	path = power-profile-tray
-	url = https://github.com/SayedHasan1985/power-profile-tray.git
-	branch = main
 [submodule "developer-tools-updater"]
 	path = developer-tools-updater
 	url = https://github.com/SayedHasan1985/developer-tools-updater.git
+	branch = main
+[submodule "dual-account-switcher"]
+	path = dual-account-switcher
+	url = https://github.com/SayedHasan1985/dual-account-switcher.git
+	branch = main
+[submodule "dual-account-notification-pipe"]
+	path = dual-account-notification-pipe
+	url = https://github.com/SayedHasan1985/dual-account-notification-pipe.git
+	branch = main
+[submodule "dual-account-power-profile"]
+	path = dual-account-power-profile
+	url = https://github.com/SayedHasan1985/dual-account-power-profile.git
 	branch = main
